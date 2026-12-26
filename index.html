@@ -1,26 +1,82 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"
 <head>
-    <meta charset="UTF">
+    <meta charset="UTF-8">
     <meta name="viewport"
-content="width=device-width,
-initial-scale=1.0">
-   <title>My WebOS</title>
-   <link rel="stylesheet" href="style.css">
+content="width=device-width,initial-scale=1.0">
+<title>My WebOS</title>
+<link rel="stylesheet"href="style.css">
 </head>
 <body>
 
     <div class="desktop">
-      <h1>My WebOS</h1>
-      <p>Welcome to your own operating system</p>
-    </div>
-     
-    <div class="taskbar">
-        <button id="startbtn">start</button>
 
-    <div class="clock" id="clock"></div>
+    <div class="desktop-icons">
+    <div>class="desktop-icons"
+onclick="openApp('My Computer')">
+      <span>Computer</span>
+      <p>myComputer</p>
     </div>
 
-    <script src="script.js"></script>
-    </body>
-    </html>
+    <div class="desktop-icon"
+onclick="openApp('Files')">
+<span>Files</span>
+<P>Files</P>
+</div>
+
+<div class="desktop-icon"
+onclick="openApp('Brower')">
+<span>Brower</span>
+<P>Browser</P>
+</div>
+
+     <div class="desktop-icon"
+onclick="openApp('Notepad')">
+<span>Notepad</span>
+<p>Notepad</p>
+</div>
+
+<div class="desktop-icon"
+onclick="openApp('Calculator')">
+<span>Calculator</span>
+<P>Calculator</P>
+</div>
+
+   <div class="desktop-icon"
+onclick="openApp('Setting')">
+<span>Setting</span>
+<p>Setting</p>
+</div>
+
+<div id="windowArea"><</div>
+
+    <div class="start-menu"
+id="startMenu">
+    <h2>My WebOS</h2>
+    <input type="text"
+placeholder="Search app..."
+id="appSearch">
+      <div class="app-list">
+      <button
+onclick="openApp('Files')"></button>
+      <button
+onclick="openApp('Browser')"></button>   
+      <button
+onclick="openApp('Notepad')"></button>   
+      <button
+onclick="openApp('Calculator')"></button>       
+   <button
+onclick="openApp('Setting')"></button>
+</div>
+</div>
+
+</div>
+ 
+<div class="taskbar">
+   <button id="startBtn">Start</button> 
+   <div class="taskbar-center">My WebOS</div>
+   <div class="clock"id="clock"></div></div>
+
+   <script src="script.js"></script>
+</body>
+</html>
