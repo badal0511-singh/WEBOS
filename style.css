@@ -1,0 +1,46 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    overflow:hidden;
+}
+
+.desktop{
+    height:1000vh;
+    background-color:black;
+    color:white;
+    padding:40px;
+}
+
+.desktop h1{
+    font-size:40px;
+}
+
+.taskbar{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    height:55px;
+    background:#111827;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0.25px;
+    color:white;
+}
+
+button{ 
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.clock{
+    font-size:16px;
+}
+
