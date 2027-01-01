@@ -1,395 +1,404 @@
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-font-family:Arial,sans-serif;  
-overflow:hidden;
-background:#10172b  
+body {
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    background: #10172b;
 }
 
-button{
-cursor:pointer;
-border:none;
-border-radius:7px;
-padding:10px 15px;    
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 15px;
 }
 
 .login-screen,
-.lock-screen{
-position:fixed;
-inset:0;
-z-index:5000;
-display:flex;  
-justify-content:center;
-align-items:center;
-background:linear-gradient(135deg,#10172b,#244b83,#543b83);
-color:white;
+.lock-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #10172b, #244b83, #543b83);
+    color: white;
 }
 
-.login-box{
-width:340px;
-max-width:90%;
-padding:35px;
-text-align:center;
-background:#ffffff18;
-backdrop-filter:blur(20px);
-border:1px solid #ffffff30;
-border-radius:20px;
-box-shadow:0 15px 50px #0005;
+.login-box {
+    width: 340px;
+    max-width: 90%;
+    padding: 35px;
+    text-align: center;
+    background: #ffffff18;
+    backdrop-filter: blur(20px);
+    border: 1px solid #ffffff30;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px #0005;
 }
 
 .profile {
-font-size:65px;
-margin-bottom:15px;
+    font-size: 65px;
+    margin-bottom: 15px;
 }
 
 .login-box h1 {
-    margin-bottom:10px;
+    margin-bottom: 10px;
 }
 
 .login-box p {
-margin-bottom:20px;
+    margin-bottom: 20px;
 }
 
 .login-box input {
-width:100%;   
-padding:13px;
-margin:8px 0;
-border:none;
-border-radius:8px;
-outline:none;
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    outline: none;
 }
 
-.login-box button{
-width:100%;
-margin:12px 0;
-background:#3b82f6;
-color:white;
+.login-box button {
+    width: 100%;
+    margin: 12px 0;
+    background: #3b82f6;
+    color: white;
 }
 
-.login-box samll {
-color:#ddd;    
+.login-box small {
+    color: #ddd;
 }
 
 #loginError {
-    color:#ffaaaa;
-    font-size:13px;
-    margin:5px;
+    color: #ffaaaa;
+    font-size: 13px;
+    margin: 5px;
 }
 
-.lock-screen{
-display:none;
-z-index:4000;
-text-align:center;
+.lock-screen {
+    display: none;
+    z-index: 4000;
+    text-align: center;
 }
 
 .lock-content h1 {
-font-size:75px;
+    font-size: 75px;
 }
 
-.lock-content p{
-margin:15px;
-font-size:20px;    
+.lock-content p {
+    margin: 15px;
+    font-size: 20px;
 }
 
-.lock-content button{
-background:white; 
-color:#111827;
-margin-top:20px;   
+.lock-content button {
+    background: white;
+    color: #111827;
+    margin-top: 20px;
 }
 
 .desktop {
-height:100vh;
-padding:15px;
-padding-bottom:65px; 
-background:linear-gradient(135deg,#10172b,#243b68,#392b65);
-color:white;
-display:none;   
+    height: 100vh;
+    padding: 15px;
+    padding-bottom: 65px;
+    background: linear-gradient(135deg, #10172b, #243b68, #392b65);
+    color: white;
+    display: none;
 }
 
-desktop-icons{
-display:grid;
-grid-template-columns:90px;    
-gap:12px;
-width:100px;
+.desktop-icons {
+    display: grid;
+    grid-template-columns: 90px;
+    gap: 12px;
+    width: 100px;
 }
 
 .desktop-icon {
-width:85px;
-text-align:center;
-padding:10px 5px;
-border-radius:8px;
-cursor:pointer; 
+    width: 85px;
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 8px;
+    cursor: pointer;
 }
 
-.desktop-icon:hover{
-background:#ffffff30;
+.desktop-icon:hover {
+    background: #ffffff30;
 }
 
 .desktop-icon span {
-font-size:35px;
+    font-size: 35px;
 }
 
 .desktop-icon p {
-font-size:12px;
-margin-top:5px;  
+    font-size: 12px;
+    margin-top: 5px;
 }
 
-.taskbar{
-position:fixed;  
-bottom:0; 
-width:100%;
-height:55px;
-background:#111827dd;
-backdrop-filter:blur(20px);
-display:none;
-align-items:center;
-justify-content:space-between;
-padding:0 12px;
-color:white;
-z-index:2000;
+.taskbar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 55px;
+    background: #111827dd;
+    backdrop-filter: blur(20px);
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    color: white;
+    z-index: 2000;
 }
 
-.start-button{
-font-size:22px;
-background:#334155;    
-color:white;
+.start-button {
+    font-size: 22px;
+    background: #334155;
+    color: white;
 }
 
-taskbar-apps{
-display:flex;
-gap:5px;
-flex:1;
-padding-left:10px;
-overflow:hidden; 
+.taskbar-apps {
+    display: flex;
+    gap: 5px;
+    flex: 1;
+    padding-left: 10px;
+    overflow: hidden;
 }
 
-.taskbar-apps button{
-background:#334155 ; 
-color:white;  
+.taskbar-apps button {
+    background: #334155;
+    color: white;
 }
 
-.system-tray{
-display:flex;
-align-items:center;
-gap:8px;    
+.system-tray {
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
 .system-tray button {
-background:transparent;
-color:white;
-padding:8px;   
+    background: transparent;
+    color: white;
+    padding: 8px;
 }
 
-.clock{
-font-size:13px;
-text-align:right;    
+.clock {
+    font-size: 13px;
+    text-align: right;
 }
 
 .start-menu,
 .notification-panel,
 .quick-panel,
-.power-menu{
-display:none;    
-position:fixed;
-background:#1e293bf2;
-backdrop-filter:blur(20px);
-color:white;
-padding:20px;
-border-radius:15px;
-box-shadow: 0 10px 40px #0008;
-z-index:3000;
+.power-menu {
+    display: none;
+    position: fixed;
+    background: #1e293bf2;
+    backdrop-filter: blur(20px);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px #0008;
+    z-index: 3000;
 }
 
-.start-menu{
-bottom:65px;
-left:12px;
-width:300px;    
+.start-menu {
+    bottom: 65px;
+    left: 12px;
+    width: 300px;
 }
 
-.start-menu h2{
-margin-bottom:15px;    
+.start-menu h2 {
+    margin-bottom: 15px;
 }
 
-.start-menu input{
-width:100%;
-padding:12px;
-border:none;
-border-radius:8px;
-margin-bottom:15px;
+.start-menu input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 15px;
 }
 
-.app-list{
-display:grid;
-gap:8px;    
+.app-list {
+    display: grid;
+    gap: 8px;
 }
 
 .app-list button,
 .notification-panel button,
 .quick-panel button,
-.power-menu button{
-width:100%;background:#334155;
-color:white;
-text-align: left;
-margin-top: #475569;
+.power-menu button {
+    width: 100%;
+    background: #334155;
+    color: white;
+    text-align: left;
+    margin-top: 7px;
 }
 
-.power-button{
-width:100%;
-margin-top: 15px;    
-background:#dc2626 ;
-color:white;
+.app-list button:hover,
+.quick-panel button:hover,
+.power-menu button:hover {
+    background: #475569;
 }
 
-.notification-panel{
-right:10px;
-bottom: 65px;
-width:300px;
+.power-button {
+    width: 100%;
+    margin-top: 15px;
+    background: #dc2626;
+    color: white;
 }
 
-.notification-panel h2{
-margin-bottom: 15px;    
+.notification-panel {
+    right: 10px;
+    bottom: 65px;
+    width: 300px;
 }
 
-.notification-panel p{
-background: #334155;    
-padding:12px;
-margin:8px 0;
-border-radius: 8px;
+.notification-panel h2 {
+    margin-bottom: 15px;
 }
 
-.quick-panel{
-right:10px;
-bottom:65px;
-width:260px;
+.notification-panel p {
+    background: #334155;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+}
+
+.quick-panel {
+    right: 10px;
+    bottom: 65px;
+    width: 260px;
 }
 
 .quick-panel h3,
-.power-menu h3{
-margin-bottom:12px;    
+.power-menu h3 {
+    margin-bottom: 12px;
 }
 
-.power-menu{
-bottom:65px;
-left:320px;
-width:220px;    
+.power-menu {
+    bottom: 65px;
+    left: 320px;
+    width: 220px;
 }
 
-.app-window{
-position: absolute;
-top:90px;
-left:180px;
-width:450px;
-max-width:calc(100vw-25px);
-max-height:calc(100vh-160px);
-background:#f8fafc;
-overflow:hidden;
-box-shadow: flex;
-display:flex;
-flex-direction: column;    
+.app-window {
+    position: absolute;
+    top: 90px;
+    left: 180px;
+    width: 450px;
+    max-width: calc(100vw - 25px);
+    max-height: calc(100vh - 160px);
+    background: #f8fafc;
+    color: #111827;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px #0008;
+    display: flex;
+    flex-direction: column;
 }
 
-.window-header{
-background:#1e293b;
-color:white;
-padding:12px;
-display:flex;
-justify-content: space-between;
-align-items: center;
-cursor: move;
-touch-action: none;
+.window-header {
+    background: #1e293b;
+    color: white;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: move;
+    touch-action: none;
 }
 
-.window-controls{
-display: flex;
-gap:5px;    
+.window-controls {
+    display: flex;
+    gap: 5px;
 }
 
-.window-controls button{
-padding: 5px 9px;    
-background: #475569;
-color: white;
+.window-controls button {
+    padding: 5px 9px;
+    background: #475569;
+    color: white;
 }
 
-.window-controls.close{
-background: #ef4444;    
+.window-controls .close {
+    background: #ef4444;
 }
 
-.window-content{
-padding: 20px;    
-overflow: auto;
-flex:1;
+.window-content {
+    padding: 20px;
+    overflow: auto;
+    flex: 1;
 }
 
-.window-content textarea{
-width: 100%;    
-height: 220%;
-padding: 12px;
-resize: vertical;
+.window-content textarea {
+    width: 100%;
+    height: 220px;
+    padding: 12px;
+    resize: vertical;
 }
 
 .window-content input,
-.window-content select{
-padding: 10%px;    
-margin: 7px 0;
+.window-content select {
+    padding: 10px;
+    margin: 7px 0;
 }
 
-.file-item{
-padding: 12px;    
-margin: 6px 0;
-background: #e2e8f0;
-border-radius:7px;
-display:flex;
-justify-content:space-between;
-color: #111827;
+.file-item {
+    padding: 12px;
+    margin: 6px 0;
+    background: #e2e8f0;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    color: #111827;
 }
 
-.file-item button{
-background: #ef4444;
-color: white;
-padding: 5px 9px;    
+.file-item button {
+    background: #ef4444;
+    color: white;
+    padding: 5px 9px;
 }
 
-.app-action{
-background:#2563eb;
-color: white;
-margin: 5px;
+.app-action {
+    background: #2563eb;
+    color: white;
+    margin: 5px;
 }
 
-body.light-mode .destop{
-background: linear-gradient(135deg,#b9d9ff,#e2e8f0); 
-color: white;   
+body.light-mode .desktop {
+    background: linear-gradient(135deg, #b9d9ff, #e2e8f0);
+    color: #111827;
 }
 
-body.light-mode.taskbar{
- background: #e2e8eff0;
- color: #111827;   
+body.light-mode .taskbar {
+    background: #e2e8eff0;
+    color: #111827;
 }
 
-@media(max-width:600px){
-.app-window{
-left:10px;
-top:70px;
-width: calc(100vw-20px);
-}
+@media (max-width: 600px) {
+    .app-window {
+        left: 10px;
+        top: 70px;
+        width: calc(100vw - 20px);
+    }
 
-.start-menu{
-width: calc(100vw-20px);
-}
+    .start-menu {
+        width: calc(100vw - 24px);
+    }
 
-.power-menu{
-left: auto;    
-right: 10px;
-}
+    .power-menu {
+        left: auto;
+        right: 10px;
+    }
 
-.taskbar-center{
-display: none;    
-}
+    .taskbar-center {
+        display: none;
+    }
 
-.system-tray{
-gap: 2px;    
-}
+    .system-tray {
+        gap: 2px;
+    }
 }
