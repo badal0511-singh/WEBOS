@@ -1,82 +1,119 @@
 <!DOCTYPE html>
-<html lang="en"
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-content="width=device-width,initial-scale=1.0">
-<title>My WebOS</title>
-<link rel="stylesheet"href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My WebOS</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="desktop">
-
-    <div class="desktop-icons">
-    <div>class="desktop-icons"
-onclick="openApp('My Computer')">
-      <span>Computer</span>
-      <p>myComputer</p>
+    <div class="login-screen" id="loginScreen">
+        <div class="login-box">
+            <div class="profile">👤</div>
+            <h1>Welcome Back</h1>
+            <p>My WebOS Account</p>
+            <input type="text" id="username" placeholder="Username" value="User">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="login()">Sign In</button>
+            <p id="loginError"></p>
+            <small>Demo password: 1234</small>
+        </div>
     </div>
 
-    <div class="desktop-icon"
-onclick="openApp('Files')">
-<span>Files</span>
-<P>Files</P>
-</div>
+    <div class="lock-screen" id="lockScreen">
+        <div class="lock-content">
+            <h1 id="lockTime"></h1>
+            <p id="lockDate"></p>
+            <button onclick="unlock()">Unlock</button>
+        </div>
+    </div>
 
-<div class="desktop-icon"
-onclick="openApp('Brower')">
-<span>Brower</span>
-<P>Browser</P>
-</div>
+    <div class="desktop" id="desktop">
 
-     <div class="desktop-icon"
-onclick="openApp('Notepad')">
-<span>Notepad</span>
-<p>Notepad</p>
-</div>
+        <div class="desktop-icons">
+            <div class="desktop-icon" onclick="openApp('Computer')">
+                <span>💻</span>
+                <p>Computer</p>
+            </div>
 
-<div class="desktop-icon"
-onclick="openApp('Calculator')">
-<span>Calculator</span>
-<P>Calculator</P>
-</div>
+            <div class="desktop-icon" onclick="openApp('Files')">
+                <span>📁</span>
+                <p>Files</p>
+            </div>
 
-   <div class="desktop-icon"
-onclick="openApp('Setting')">
-<span>Setting</span>
-<p>Setting</p>
-</div>
+            <div class="desktop-icon" onclick="openApp('Browser')">
+                <span>🌐</span>
+                <p>Browser</p>
+            </div>
 
-<div id="windowArea"><</div>
+            <div class="desktop-icon" onclick="openApp('Notepad')">
+                <span>📝</span>
+                <p>Notepad</p>
+            </div>
 
-    <div class="start-menu"
-id="startMenu">
-    <h2>My WebOS</h2>
-    <input type="text"
-placeholder="Search app..."
-id="appSearch">
-      <div class="app-list">
-      <button
-onclick="openApp('Files')"></button>
-      <button
-onclick="openApp('Browser')"></button>   
-      <button
-onclick="openApp('Notepad')"></button>   
-      <button
-onclick="openApp('Calculator')"></button>       
-   <button
-onclick="openApp('Setting')"></button>
-</div>
-</div>
+            <div class="desktop-icon" onclick="openApp('Calculator')">
+                <span>🧮</span>
+                <p>Calculator</p>
+            </div>
 
-</div>
- 
-<div class="taskbar">
-   <button id="startBtn">Start</button> 
-   <div class="taskbar-center">My WebOS</div>
-   <div class="clock"id="clock"></div></div>
+            <div class="desktop-icon" onclick="openApp('Settings')">
+                <span>⚙️</span>
+                <p>Settings</p>
+            </div>
+        </div>
 
-   <script src="script.js"></script>
+        <div id="windowArea"></div>
+
+        <div class="start-menu" id="startMenu">
+            <h2>My WebOS</h2>
+            <input type="text" id="appSearch" placeholder="Search applications...">
+            <div class="app-list">
+                <button onclick="openApp('Files')">📁 File Manager</button>
+                <button onclick="openApp('Browser')">🌐 Browser</button>
+                <button onclick="openApp('Notepad')">📝 Notepad</button>
+                <button onclick="openApp('Calculator')">🧮 Calculator</button>
+                <button onclick="openApp('Settings')">⚙️ Settings</button>
+                <button onclick="openApp('About')">ℹ️ About WebOS</button>
+            </div>
+            <button class="power-button" onclick="showPower()">⏻ Power</button>
+        </div>
+
+        <div class="notification-panel" id="notificationPanel">
+            <h2>Notifications</h2>
+            <p>🔔 Welcome to My WebOS!</p>
+            <p>💻 Your system is running normally.</p>
+            <button onclick="toggleNotifications()">Close</button>
+        </div>
+
+        <div class="quick-panel" id="quickPanel">
+            <h3>Quick Settings</h3>
+            <button onclick="toggleTheme()">🌙 Change Theme</button>
+            <button onclick="lockSystem()">🔒 Lock Screen</button>
+            <button onclick="openApp('Settings')">⚙️ Settings</button>
+            <button onclick="toggleQuick()">Close</button>
+        </div>
+
+        <div class="power-menu" id="powerMenu">
+            <h3>Power Options</h3>
+            <button onclick="lockSystem()">🔒 Lock</button>
+            <button onclick="logout()">↪ Sign Out</button>
+            <button onclick="restartSystem()">🔄 Restart</button>
+            <button onclick="showPower()">Cancel</button>
+        </div>
+
+    </div>
+
+    <div class="taskbar" id="taskbar">
+        <button class="start-button" onclick="toggleStart()">⊞</button>
+        <div class="taskbar-apps" id="taskbarApps"></div>
+        <div class="system-tray">
+            <button onclick="toggleQuick()">⚙</button>
+            <button onclick="toggleNotifications()">🔔</button>
+            <div class="clock" id="clock"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
